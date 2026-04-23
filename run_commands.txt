@@ -1,0 +1,3 @@
+pip install -r requirements.txt
+python run_benchmark.py --dataset data/hotpot_120.json --out-dir outputs/hotpot_120_run --actor-provider llama --judge-mode exact --reflect-mode llm --reflexion-attempts 3
+python autograde.py --report-path outputs/hotpot_120_simulated/report.json
